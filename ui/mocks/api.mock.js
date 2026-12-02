@@ -56,7 +56,18 @@ const allEntries = () => [...folders.values()].flat()
 export const mocks = [
   {
     match: (request) => request.path === '/api/git/summary',
-    handler: () => json({ ok: true, repository: null }),
+    handler: () =>
+      json({
+        ok: true,
+        repository: {
+          branch: 'feature/mobile-layout-fix',
+          upstream: 'origin/feature/mobile-layout-fix',
+          ahead: 2,
+          behind: 1,
+          changeCount: 5,
+          worktrees: [],
+        },
+      }),
   },
   {
     match: (request) => request.method === 'GET' && request.path === '/api/entries',

@@ -2,6 +2,15 @@
 
 All notable changes to Remote File Manager are documented here.
 
+## 1.1.4
+
+### Fixed
+
+- The user interface fits phone screens again: the top bar no longer overflows
+  the page (the logo shows its mark only and the branch chip its change count),
+  so the page is no longer wider than the screen and dialogs stay centered.
+- Long file paths in page titles wrap instead of running off the screen.
+
 ## 1.1.3
 
 ### Changed

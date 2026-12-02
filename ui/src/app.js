@@ -2,12 +2,12 @@ import { component } from 'imp'
 import { initHttpClient } from 'imp/http'
 import { router, wait } from 'imp/router'
 import { initState } from 'imp/state'
-import { icon } from 'imp/std'
 import { emptyState } from 'imp/std/display'
 import { toast } from 'imp/std/feedback'
-import { appLogo, shell, themeSelect } from 'imp/std/shell'
-import { luFolder, luFolderOpen, luGitCompareArrows, luRotateCcwClock } from 'imp/icons'
+import { shell, themeSelect } from 'imp/std/shell'
+import { luFolder, luGitCompareArrows, luRotateCcwClock } from 'imp/icons'
 import { app } from './app-map.js'
+import { brandLogo } from './components/brand-logo.js'
 import { branchMenu } from './components/branch-menu.js'
 import { dialogHost } from './components/dialog-host.js'
 import { searchPalette } from './components/search-palette.js'
@@ -19,6 +19,7 @@ import { gitStatus } from './screens/git-status.js'
 import { gitHistory } from './screens/git-history.js'
 import { gitDiff } from './screens/git-diff.js'
 import { gitCompare } from './screens/git-compare.js'
+import { initPhoneState } from './lib/phone.js'
 import { loadRepository } from './lib/repository.js'
 
 const gitRepository = {
@@ -47,6 +48,7 @@ export const root = component('rfm-root', {
     initState(self, 'rfm.dialog', null)
     initState(self, 'rfm.dialog-open', false)
     initState(self, 'rfm.active-pane', 'left')
+    initPhoneState(self)
 
     loadRepository(api, repository)
 
@@ -63,11 +65,7 @@ export const root = component('rfm-root', {
 
     return shell(
       {
-        logo: appLogo({
-          label: 'Remote File Manager',
-          icon: icon(luFolderOpen, { size: 'lg', color: 'primary' }),
-          href: app.href(),
-        }),
+        logo: brandLogo(),
         map: app,
         navbar: { label: 'Sections' },
         nav: {

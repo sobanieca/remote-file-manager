@@ -1,3 +1,4 @@
+import { span } from 'imp/html'
 import { heading, icon, link, text } from 'imp/std'
 import { flex, stack } from 'imp/std/layout'
 
@@ -17,7 +18,7 @@ export const pageHeader = ({ glyph, title, subtitle, badges = [], actions = [] }
         { gap: 1 },
         flex(
           { gap: 2, verticalAlign: 'center', wrap: true },
-          heading({ level: 1 }, title),
+          heading({ level: 1 }, span({ style: 'overflow-wrap: anywhere' }, title)),
           ...badges,
         ),
         subtitleOf(subtitle),
