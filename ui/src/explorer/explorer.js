@@ -16,7 +16,7 @@ import {
   luPanelLeft,
   luPencil,
   luTextCursorInput,
-  luTrash2,
+  luTrash,
 } from 'imp/icons'
 import { createPane } from './pane-model.js'
 import { app } from '../app-map.js'
@@ -262,7 +262,7 @@ export const explorer = component('rfm-explorer', {
             : null,
         ),
         commandButton('New folder', luFolderPlus, runCommand.newFolder),
-        commandButton('Delete', luTrash2, runCommand.remove, 'danger'),
+        commandButton('Delete', luTrash, runCommand.remove, 'danger'),
       ),
     )
   },

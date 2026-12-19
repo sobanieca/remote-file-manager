@@ -12,7 +12,7 @@ import {
   luPencil,
   luRotateCcwClock,
   luTextCursorInput,
-  luTrash2,
+  luTrash,
 } from 'imp/icons'
 import { copyText } from './clipboard.js'
 import { rendersInBrowser } from './files.js'
@@ -111,7 +111,7 @@ export const entryActions = (
           onClick: () => onTransfer(entry, true),
         }
       : null,
-    { id: 'delete', label: 'Delete', icon: luTrash2, onClick: () => operations.remove([entry]) },
+    { id: 'delete', label: 'Delete', icon: luTrash, onClick: () => operations.remove([entry]) },
   ]
   return actions.filter(Boolean)
 }

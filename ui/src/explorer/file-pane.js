@@ -23,7 +23,7 @@ import {
   luLayoutGrid,
   luList,
   luRefreshCw,
-  luTrash2,
+  luTrash,
   luUpload,
   luX,
 } from 'imp/icons'
@@ -271,7 +271,7 @@ export const filePane = component('rfm-file-pane', {
           variant: 'danger',
           events: { click: () => operations.remove(model.selectedEntries()) },
         },
-        icon(luTrash2, { size: 'sm' }),
+        icon(luTrash, { size: 'sm' }),
         'Delete',
       ),
       button(

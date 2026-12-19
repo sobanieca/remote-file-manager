@@ -2,6 +2,13 @@
 
 All notable changes to Remote File Manager are documented here.
 
+## 1.1.5
+
+### Changed
+
+- The user interface is built with imp 0.1.18. The delete and warning icons are Lucide's renamed
+  trash and triangle icons.
+
 ## 1.1.4
 
 ### Fixed
