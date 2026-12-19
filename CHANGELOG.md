@@ -2,6 +2,12 @@
 
 All notable changes to Remote File Manager are documented here.
 
+## 1.1.6
+
+### Changed
+
+- The user interface is built with imp 0.1.20.
+
 ## 1.1.5
 
 ### Changed
