@@ -84,7 +84,7 @@ worktree is served when it exists.
 
 ## Installation
 
-`rfm` is a single binary for Linux and macOS (x64 and arm64). No runtime is
+`rfm` is a single binary for Linux and macOS (x64 and arm64) and Android (arm64, in Termux). No runtime is
 needed, only `git` for the git features.
 
 ### Option 1: Quick Install Script (Recommended)
@@ -120,7 +120,7 @@ sudo mv rfm /usr/local/bin/
 
 Available binaries: `remote-file-manager-linux-x64`,
 `remote-file-manager-linux-arm64`, `remote-file-manager-macos-x64`,
-`remote-file-manager-macos-arm64`
+`remote-file-manager-macos-arm64`, `remote-file-manager-android-arm64`
 
 ### Migrating from the Deno version (0.x)
 

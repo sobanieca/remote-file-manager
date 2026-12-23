@@ -2,6 +2,13 @@
 
 All notable changes to Remote File Manager are documented here.
 
+## 1.1.7
+
+### Added
+
+- A binary for Android on arm64, so rfm runs in Termux. The install script and `rfm update` pick
+  it. The arm64 Linux binary did not start there (`Could not find a PHDR: broken executable?`).
+
 ## 1.1.6
 
 ### Changed
