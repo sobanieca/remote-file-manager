@@ -1,6 +1,6 @@
 [package]
 name = "rfm"
-version = "1.1.7"
+version = "1.1.8"
 edition = "2024"
 description = "Web-based file explorer for managing files on a remote machine"
 license = "MIT"
@@ -9,7 +9,7 @@ publish = false
 
 [dependencies]
 flate2 = "1.1"
-ureq = { version = "3.4.2", default-features = false, features = ["rustls"] }
+ureq = { version = "3.6", default-features = false, features = ["rustls"] }
 
 [workspace]
 members = ["xtask"]

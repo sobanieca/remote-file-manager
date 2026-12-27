@@ -2,6 +2,13 @@
 
 All notable changes to Remote File Manager are documented here.
 
+## 1.1.8
+
+### Changed
+
+- Dependency updates with security fixes of `rustls` and the root certificates. `rfm update`
+  downloads with TLS by `aws-lc-rs`, which has post-quantum key exchange.
+
 ## 1.1.7
 
 ### Added
